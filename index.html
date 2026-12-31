@@ -1,99 +1,188 @@
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>khmedia – Independent AI & SaaS Reviews for Small Businesses</title>
-    <meta
-      name="description"
-      content="Independent guides, practical reviews, and comparisons of AI and SaaS software for freelancers, entrepreneurs, and small businesses."
-    />
-    <link rel="canonical" href="https://azmediabot.online/" />
-    
-    <!-- Open Graph Metadata -->
-    <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="khmedia" />
-    <meta property="og:url" content="https://azmediabot.online/" />
-    <meta property="og:title" content="khmedia – Independent AI & SaaS Reviews for Small Businesses" />
-    <meta
-      property="og:description"
-      content="Independent guides, practical reviews, and comparisons of AI and SaaS software for freelancers, entrepreneurs, and small businesses."
-    />
-    <meta property="og:locale" content="en_US" />
-
-    <!-- Twitter Card -->
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="khmedia – Independent AI & SaaS Reviews for Small Businesses" />
-    <meta
-      name="twitter:description"
-      content="Independent guides, practical reviews, and comparisons of AI and SaaS software for freelancers, entrepreneurs, and small businesses."
-    />
-
-    <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
-      rel="stylesheet"
-    />
-
-    <!-- Structured Data (JSON-LD) -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@graph": [
-        {
-          "@type": "WebSite",
-          "@id": "https://azmediabot.online/#website",
-          "url": "https://azmediabot.online/",
-          "name": "khmedia",
-          "description": "Independent AI & SaaS software review publisher for freelancers and small businesses.",
-          "inLanguage": "en-US",
-          "publisher": {
-            "@id": "https://azmediabot.online/#publisher"
-          }
-        },
-        {
-          "@type": "Organization",
-          "@id": "https://azmediabot.online/#publisher",
-          "name": "khmedia",
-          "url": "https://azmediabot.online/",
-          "description": "Independent digital publishing website focused on researching, reviewing, and comparing AI tools and SaaS software for freelancers, entrepreneurs, and small businesses.",
-          "knowsAbout": [
-            "Artificial Intelligence Tools",
-            "Software as a Service (SaaS)",
-            "Marketing Automation",
-            "Email Marketing Software",
-            "CRM Software",
-            "Productivity Tools",
-            "Business Growth Guides"
-          ],
-          "address": {
-            "@type": "PostalAddress",
-            "addressCountry": "DZ"
-          }
-        }
-      ]
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AZ Media — Digital Systems &amp; Automation</title>
+  <style>
+    :root {
+      --bg: #f6f4ef;
+      --surface: #ffffff;
+      --text: #1f2428;
+      --muted: #5c656d;
+      --line: #e3dfd7;
+      --accent: #3d5a6c;
+      --sage: #5b7266;
     }
-    </script>
-  </head>
-  <body class="bg-slate-50 text-slate-900 antialiased font-sans">
-    <!-- Prerendered Netlify Forms for automated bot detection during build -->
-    <form name="contact" netlify netlify-honeypot="bot-field" hidden>
-      <input type="text" name="name" />
-      <input type="email" name="email" />
-      <input type="text" name="subject" />
-      <textarea name="message"></textarea>
-      <input type="checkbox" name="consent" />
-    </form>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .container { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--line);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 68px;
+      gap: 16px;
+    }
+    .brand {
+      font-weight: 700;
+      font-size: 1.15rem;
+      letter-spacing: 0.04em;
+      color: var(--text);
+      text-decoration: none;
+    }
+    .nav-links { display: flex; gap: 18px; align-items: center; flex-wrap: wrap; }
+    .nav-links a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 0.95rem;
+    }
+    .btn {
+      display: inline-block;
+      padding: 11px 18px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: opacity 0.2s ease;
+    }
+    .btn:hover { opacity: 0.9; }
+    .btn-primary { background: var(--accent); color: #fff; }
+    .btn-outline {
+      border: 1px solid var(--line);
+      color: var(--text);
+      background: var(--surface);
+    }
+    .hero { padding: 72px 0 48px; }
+    .badge {
+      display: inline-block;
+      background: #e9efe9;
+      color: var(--sage);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+    h1 { font-size: clamp(2rem, 4vw, 3rem); line-height: 1.15; margin-bottom: 14px; }
+    .hero p { color: var(--muted); max-width: 640px; font-size: 1.05rem; margin-bottom: 24px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .section { padding: 36px 0 68px; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 18px;
+    }
+    .card h2 { font-size: 1.2rem; margin-bottom: 8px; }
+    .card p { color: var(--muted); font-size: 0.95rem; }
+    .meta { font-size: 0.82rem; color: var(--sage); font-weight: 600; margin-bottom: 6px; }
+    footer {
+      background: var(--surface);
+      border-top: 1px solid var(--line);
+      padding: 28px 0;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    .footer-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+      align-items: center;
+    }
+    footer a { color: var(--accent); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="https://azmeddia.blogspot.com" target="_blank" rel="noopener">AZ Media</a>
+      <nav class="nav-links">
+        <a href="#products">Systems</a>
+        <a href="https://azmeddia.blogspot.com" target="_blank" rel="noopener">AZ Media Blog</a>
+        <a class="btn btn-primary" href="https://payhip.com/b/fhHWn" target="_blank" rel="noopener">Get Started</a>
+      </nav>
+    </div>
+  </header>
 
-    <form name="newsletter" netlify netlify-honeypot="bot-field" hidden>
-      <input type="text" name="firstName" />
-      <input type="email" name="email" />
-      <input type="checkbox" name="consent" />
-    </form>
+  <main>
+    <section class="hero">
+      <div class="container">
+        <span class="badge">Automation &amp; Digital Systems</span>
+        <h1>AZ Media</h1>
+        <p>
+          Practical workflows, toolkits, and ready-to-deploy digital systems for creators,
+          agencies, and lean online businesses. All digital products are final sale with no refunds
+          after payment completion.
+        </p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#products">Explore Products</a>
+          <a class="btn btn-outline" href="https://azmeddia.blogspot.com" target="_blank" rel="noopener">Visit AZ Media</a>
+        </div>
+      </div>
+    </section>
 
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
+    <section id="products" class="section">
+      <div class="container">
+        <div class="grid">
+          <article class="card">
+            <div>
+              <div class="meta">Payhip Edition 01</div>
+              <h2>AI &amp; Automation System</h2>
+              <p>Core toolkit and workflow setup designed for content operations and agency execution.</p>
+            </div>
+            <a class="btn btn-primary" href="https://payhip.com/b/fhHWn" target="_blank" rel="noopener">Open on Payhip</a>
+          </article>
+
+          <article class="card">
+            <div>
+              <div class="meta">Payhip Edition 02</div>
+              <h2>Growth &amp; Outreach Kit</h2>
+              <p>Structured templates and execution guides built to streamline outreach and publishing.</p>
+            </div>
+            <a class="btn btn-primary" href="https://payhip.com/b/60jJz" target="_blank" rel="noopener">Open on Payhip</a>
+          </article>
+
+          <article class="card">
+            <div>
+              <div class="meta">Payhip Edition 03</div>
+              <h2>Agency Operating Bundle</h2>
+              <p>Complete reference resources and checklists for scaling repeatable digital workflows.</p>
+            </div>
+            <a class="btn btn-primary" href="https://payhip.com/b/mtn7i" target="_blank" rel="noopener">Open on Payhip</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-row">
+      <span>© 2027 AZ Media — All digital sales are final.</span>
+      <a href="https://azmeddia.blogspot.com" target="_blank" rel="noopener">AZ Media Official Blog</a>
+    </div>
+  </footer>
+</body>
 </html>
